@@ -1,7 +1,7 @@
 # SkilledIM Companion — Living Implementation Plan
 
 **Repository:** `skilledim-companion-desktop` (`companion-desktop/`)  
-**Document role:** Single source of truth for product scope, task tracking, verified API mapping, decisions, and execution prompts.  
+**Document role:** Single source of truth for product scope, task tracking, verified API mapping, decisions and execution prompts.  
 **Rule:** Do not create additional planning, tracking, API-mapping, architecture, or prompt documents. Update this file only.  
 **Related reference docs (not plans):** root `README.md`, `ARCHITECTURE.md`, `SECURITY.md`, `DEVELOPMENT.md`, `BUILD.md`, `RELEASE.md`.
 
@@ -207,7 +207,7 @@ Before any code changes:
 3. Work only on the assigned task and its necessary dependencies.
 4. Reuse existing SkilledIM APIs and business logic; do not invent endpoints; do not modify the Spring Boot repo; do not add Companion docs there.
 5. Implement and test against the task’s acceptance criteria.
-6. Update docs/IMPLEMENTATION-PLAN.md after the task: status, evidence/blocker, changed files, next action, and §6 Completion Summary.
+6. Update docs/IMPLEMENTATION-PLAN.md after the task: status, evidence/blocker, changed files, next action and §6 Completion Summary.
 7. Never claim tests passed if they were not run.
 8. Never create another planning or tracking document.
 

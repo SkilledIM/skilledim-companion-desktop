@@ -1,7 +1,7 @@
 //! Loopback auth-watch server for browser tab liveness (RFC 8252–style).
 //!
 //! Portal heartbeats to http://127.0.0.1:<port>/heartbeat while the Companion
-//! authorize tab is open, and POSTs /closed on pagehide. Companion ends waiting
+//! authorize tab is open and POSTs /closed on pagehide. Companion ends waiting
 //! when the tab disconnects instead of using a hardcoded countdown.
 
 use serde::Serialize;

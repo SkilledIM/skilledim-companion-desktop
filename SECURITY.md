@@ -4,7 +4,7 @@
 
 Companion does **not** collect email, username, or password.
 
-Users click **Login on SkilledIM**, authenticate in the system browser, and return via:
+Users click **Login on SkilledIM**, authenticate in the system browser and return via:
 
 `skilledim-companion://auth/callback`
 
@@ -45,7 +45,7 @@ In-memory token copies exist only for the running process after a successful res
 
 ## Capabilities
 
-`src-tauri/capabilities/default.json` grants least privilege for core events, deep-link, and opener. Do not add shell/filesystem permissions without review.
+`src-tauri/capabilities/default.json` grants least privilege for core events, deep-link and opener. Do not add shell/filesystem permissions without review.
 
 ## Reporting
 

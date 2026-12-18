@@ -1,6 +1,6 @@
 # SkilledIM Companion
 
-Desktop attendance companion for **SkilledIM HRM**, built with **Vite**, **TypeScript**, and **Tauri 2**.
+Desktop attendance companion for **SkilledIM HRM**, built with **Vite**, **TypeScript** and **Tauri 2**.
 
 Agents authorize through SkilledIM in the **system browser** (never by typing a password into Companion), then check in / check out against the existing SkilledIM cloud APIs.
 
